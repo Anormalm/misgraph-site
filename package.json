@@ -1,0 +1,10 @@
+{
+  "name": "misgraph-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/groundlm/*.test.mjs tests/site.test.mjs"
+  },
+  "engines": { "node": ">=22" }
+}

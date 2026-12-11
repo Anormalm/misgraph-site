@@ -1,0 +1,40 @@
+#difficulty-results tbody th,#difficulty-results thead th:first-child{position:sticky;left:0;z-index:1;background:#fff;min-width:150px;white-space:normal;text-align:left}
+#difficulty-results th small{display:block;font-weight:400;color:#536575;margin-top:3px}
+.hypothesis-table th,.hypothesis-table td{white-space:normal;text-align:left;vertical-align:top;min-width:180px;max-width:560px}
+.hypothesis-table th{width:38%}
+.study-update{border-left:3px solid #2458d3;padding:10px 14px;background:#f3f6fc;font-size:15px;line-height:1.5;margin:0 0 20px}
+.study-update a{font-weight:600}
+@media(max-width:640px){#difficulty-results tbody th,#difficulty-results thead th:first-child{min-width:120px;max-width:150px}.stats{grid-template-columns:1fr}.intro{font-size:18px}}
+
+.triangle-bar{display:grid;grid-template-columns:120px minmax(40px,1fr) 56px;gap:12px;align-items:center;margin:24px 0;font-size:16px}.triangle-bar b{font-variant-numeric:tabular-nums;text-align:right}.triangle-track{background:#e8edf3;height:24px;border-radius:3px;overflow:hidden}.triangle-track>div{height:100%;background:#2458d3}.triangle-bar:nth-of-type(2) .triangle-track>div{background:repeating-linear-gradient(135deg,#456079 0,#456079 5px,#617b92 5px,#617b92 8px)}.triangle-result{font-size:16px;line-height:1.6}.triangle-result strong{font-size:26px;color:#142f48}
+@media(max-width:480px){.triangle-bar{grid-template-columns:94px minmax(30px,1fr) 48px;gap:8px;font-size:14px}.triangle-result strong{font-size:23px}}
+
+.triangle-comparison>*{min-width:0}.triangle-comparison{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:900px){.triangle-comparison{grid-template-columns:minmax(0,1fr)}}
+
+.ordering-figure{margin:24px 0 32px}
+.ordering-figure h3{margin:0 0 12px}
+.ordering-legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:18px;font-size:14px}
+.ordering-legend span{display:inline-flex;align-items:center;gap:6px}
+.ordering-legend i{display:inline-block;width:14px;height:14px;border-radius:2px}
+.ordering-task+.ordering-task{margin-top:18px}
+.ordering-task h3{margin:0 0 6px;font-size:16px}
+.ordering-bar{display:grid;grid-template-columns:6rem minmax(0,1fr);gap:8px;align-items:center;margin:4px 0;font-size:13px}
+.ordering-track{display:flex;height:24px;overflow:hidden;border-radius:3px}
+.ordering-track span{display:grid;place-items:center;flex-shrink:0;font-weight:650;font-variant-numeric:tabular-nums}
+.ordering-exact{background:#2458d3;color:#fff}
+.ordering-other{background:#c5892c}
+.ordering-cutoff{background:repeating-linear-gradient(135deg,#dce4ef 0,#dce4ef 5px,#e9eef5 5px,#e9eef5 8px);color:#142f48}
+.ordering-figure figcaption{margin-top:16px;color:#526374;font-size:14px}
+
+.ordering-performance-scroll{position:relative;display:flex;overflow-x:auto;padding-top:24px}
+.ordering-performance-scroll:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
+.ordering-performance-axis{position:sticky;left:0;z-index:1;display:flex;flex:0 0 2rem;flex-direction:column;justify-content:space-between;height:10rem;background:#fff;color:#526374;font-size:12px}
+.ordering-performance-axis span{height:0;line-height:0;padding-left:4px}
+.ordering-model-columns{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(60px,1fr);flex:1;min-width:var(--series-min-width);margin:0;padding:0;list-style:none}
+.ordering-model-column{min-width:0;text-align:center}
+.ordering-model-bars{height:10rem;display:flex;align-items:flex-end;justify-content:center;gap:5px;border-top:1px solid #dce3ed;border-bottom:1px solid #b6c3d2;background:repeating-linear-gradient(to top,transparent 0,transparent calc(33.333% - 1px),#e0e7ef calc(33.333% - 1px),#e0e7ef 33.333%)}
+.ordering-model-bars div{position:relative;width:16px;border-radius:3px 3px 0 0}
+.ordering-model-bars b{position:absolute;left:0;bottom:100%;width:100%;font-size:11px;color:#142f48}
+.ordering-column-bfs{background:#2458b8}
+.ordering-column-frontier{background:#187b73}
+.ordering-model-label{display:block;max-width:74px;margin:8px auto 0;padding:0 3px 8px;overflow-wrap:anywhere;font-size:11px;line-height:1.2;font-weight:600}
